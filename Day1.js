@@ -29,3 +29,25 @@ function reverseString(str) {
 }
 
 console.log(reverseString("hello"));
+
+function isPrime(num) {
+    if (num <= 1) {
+        return false;  // Numbers <= 1 are not prime
+    }
+    if (num === 2) {
+        return true;   // 2 is the only even prime
+    }
+    if (num % 2 === 0) {
+        return false;  // Even numbers > 2 are not prime
+    }
+    // Check divisibility from 3 to sqrt(num), skipping evens
+    for (let i = 3; i <= Math.sqrt(num); i += 2) {
+        if (num % i === 0) {
+            return false;
+        }
+    }
+    return true;
+}
+
+console.log(isPrime(2));   
+console.log(isPrime(17));
