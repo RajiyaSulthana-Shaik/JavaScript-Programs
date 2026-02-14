@@ -75,17 +75,18 @@ const evenodd = (num) => {
     }
     return "odd"
 }
-let a = evenodd(8);
-console.log(a)
-let b = evenodd(253);
-console.log(b)
+let a = document.querySelector(".checkevenodd");
+let num1 = 255;
+a.textContent = num1 + " is a "+ evenodd(num1);
+
 
 //Square
 const squarenum = (num2) => {
     return num2**2;
 }
-let c = squarenum(8);
-console.log(c)
+let c = document.querySelector(".square");
+let num2 = 3;
+c.textContent = num2 + " square is " + squarenum(num2);
 
 //find large element in array Js
 const largestele = (...arr) =>{
@@ -98,8 +99,9 @@ const largestele = (...arr) =>{
     }
     return max;
 }
-let res = largestele(20000,90,800,3,400,10000,2,7);
-console.log(res);
+let d = document.querySelector(".large")
+d.textContent = largestele(20000,90,800,3,400,10000,2,7);
+
 
 //count vowels in string
 const countvowels = (str) => {
@@ -112,15 +114,17 @@ const countvowels = (str) => {
     }
     return count;
 }
-let countofvowels = countvowels("rajiyasulthana");
-console.log(countofvowels);
+let e = document.querySelector(".vowels");
+let str = "rajiyasulthana"
+e.textContent = str + " contains " + countvowels(str) + " vowels"
 
 //reversestring
 const reversestr = (str) =>{
     return str.split('').reverse().join('')
 }
-let stringreverse = reversestr("rajiya")
-console.log(stringreverse);
+let f = document.querySelector(".reverse");
+let str2="rajiya";
+f.textContent = str2 + " reverse is " + reversestr(str2)
 
 
 
