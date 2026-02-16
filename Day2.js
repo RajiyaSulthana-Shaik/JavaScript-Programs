@@ -66,7 +66,7 @@
 // let result = stringrev("rajiya")
 // console.log(result)
 
-
+//=========================Day2=======================
 
 //Evenodd
 const evenodd = (num) => {
