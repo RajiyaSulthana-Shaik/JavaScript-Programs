@@ -11,7 +11,7 @@ const sumofarrayelements = (...arr) =>{
     }
     return sum;
 }
-const a = document.querySelector(".a");
+let a = document.querySelector(".sumArrayEle");
 a.textContent = sumofarrayelements(1,2,3,4,2,10,77,11);
 
 //count even numbers in array 
@@ -27,7 +27,7 @@ const evennums = (...arr) =>{
     return count;
 }
 
-let b = document.querySelector(".a");
+let b = document.querySelector(".countEvenNums");
 b.textContent = evennums(2,4,6,8,10,22,24,26)
 
 //check palindrome madam = true
@@ -41,11 +41,10 @@ const palindrome = (str) =>{
     return "false"
 
 }
-
-const c = document.querySelector(".a");
+let c = document.querySelector(".Palindrome");
 c.textContent = palindrome("madam")
 
-//find smallest element
+//find smallest element in array
 
 const large = (...arr) =>{
     let array = [...arr];
@@ -57,5 +56,5 @@ const large = (...arr) =>{
     }
     return min;
 }
-let d = document.querySelector(".a");
+let d = document.querySelector(".FindSmallEle");
 d.textContent = large(100,0,-2,7,8,900,6)
